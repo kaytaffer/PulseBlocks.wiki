@@ -25,4 +25,10 @@ clock source, PLL lock, and clock fail conditions to be monitored
 |    3 |   D(6) | 36 |     - |
 |    4 |   D(7) | 37|     - |
 
-
+# interrupts
+| interrupt | flag     | enable   | priority    | subpriority |
+| --------- | -------- | -------- | ----------- | ----------- |
+| INT1      | IFS0<7>  | IECO<7>  | IPC1<28:26> | IPC1<25:24> |
+| INT2      | IFS0<11> | IECO<11> | IPC2<28:26> | IPC2<25:24> |
+| INT3      | IFS0<15> | IECO<15> | IPC3<28:26> | IPC3<25:24> |
+| INT4      | IFS0<19> | IECO<19> | IPC4<28:26> | IPC4<25:24> |
